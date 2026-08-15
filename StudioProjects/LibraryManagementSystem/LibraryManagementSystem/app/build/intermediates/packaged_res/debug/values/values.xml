@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="accent">#FF6F00</color>
+    <color name="black">#212121</color>
+    <color name="gray">#9E9E9E</color>
+    <color name="gray_light">#F5F5F5</color>
+    <color name="green">#2E7D32</color>
+    <color name="ic_launcher_background">#1565C0</color>
+    <color name="primary">#1565C0</color>
+    <color name="primary_dark">#0D47A1</color>
+    <color name="red">#D32F2F</color>
+    <color name="white">#FFFFFF</color>
+    <string name="app_name">Library Management System</string>
+    <string name="by_author">by %1$s</string>
+    <string name="date_info">Issued: %1$s  |  Due: %2$s</string>
+    <string name="qty_label">Qty: %1$d</string>
+    <string name="student_info">%1$s (ID: %2$s)</string>
+    <style name="DashboardButton">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginBottom">10dp</item>
+        <item name="android:backgroundTint">@color/primary</item>
+        <item name="android:textColor">@color/white</item>
+    </style>
+    <style name="Theme.LibraryApp" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryDark">@color/primary_dark</item>
+        <item name="colorAccent">@color/accent</item>
+        <item name="android:windowBackground">@color/gray_light</item>
+    </style>
+</resources>

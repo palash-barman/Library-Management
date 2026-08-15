@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/app_name"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="@color/primary" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:lineSpacingExtra="4dp"
+        android:text="Version 1.0\n\nA simple offline Android application for managing library books and borrowing activity. Built with Java and SQLite for a single-librarian (Admin) library.\n\nFeatures:\n• Add, update, delete and search books\n• Issue and return books\n• Track available and issued quantities\n• View basic reports\n\nThis project was built to satisfy the accompanying Software Requirements Specification (SRS), demonstrating core OOP concepts (encapsulation, inheritance, abstraction, interfaces, polymorphism) alongside local SQLite storage." />
+</LinearLayout>

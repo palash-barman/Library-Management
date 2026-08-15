@@ -1,0 +1,114 @@
+[
+    {
+        "merged": "C:\\Users\\Betopia\\.gradle\\daemon\\8.4\\com.example.librarymanagementsystem.app-merged_res-32:\\layout_activity_login.xml.flat",
+        "source": "C:\\Users\\Betopia\\.gradle\\daemon\\8.4\\com.example.librarymanagementsystem.app-main-34:\\layout\\activity_login.xml"
+    },
+    {
+        "merged": "C:\\Users\\Betopia\\.gradle\\daemon\\8.4\\com.example.librarymanagementsystem.app-merged_res-32:\\layout_item_issued_book.xml.flat",
+        "source": "C:\\Users\\Betopia\\.gradle\\daemon\\8.4\\com.example.librarymanagementsystem.app-main-34:\\layout\\item_issued_book.xml"
+    },
+    {
+        "merged": "C:\\Users\\Betopia\\.gradle\\daemon\\8.4\\com.example.librarymanagementsystem.app-merged_res-32:\\layout_fragment_return.xml.flat",
+        "source": "C:\\Users\\Betopia\\.gradle\\daemon\\8.4\\com.example.librarymanagementsystem.app-main-34:\\layout\\fragment_return.xml"
+    },
+    {
+        "merged": "C:\\Users\\Betopia\\.gradle\\daemon\\8.4\\com.example.librarymanagementsystem.app-merged_res-32:\\layout_fragment_reports.xml.flat",
+        "source": "C:\\Users\\Betopia\\.gradle\\daemon\\8.4\\com.example.librarymanagementsystem.app-main-34:\\layout\\fragment_reports.xml"
+    },
+    {
+        "merged": "com.example.librarymanagementsystem.app-merged_res-32:/layout_activity_main.xml.flat",
+        "source": "com.example.librarymanagementsystem.app-main-34:/layout/activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\Betopia\\.gradle\\daemon\\8.4\\com.example.librarymanagementsystem.app-merged_res-32:\\layout_item_book.xml.flat",
+        "source": "C:\\Users\\Betopia\\.gradle\\daemon\\8.4\\com.example.librarymanagementsystem.app-main-34:\\layout\\item_book.xml"
+    },
+    {
+        "merged": "com.example.librarymanagementsystem.app-merged_res-32:/menu_bottom_nav_menu.xml.flat",
+        "source": "com.example.librarymanagementsystem.app-main-34:/menu/bottom_nav_menu.xml"
+    },
+    {
+        "merged": "C:\\Users\\Betopia\\.gradle\\daemon\\8.4\\com.example.librarymanagementsystem.app-merged_res-32:\\layout_activity_edit_book.xml.flat",
+        "source": "C:\\Users\\Betopia\\.gradle\\daemon\\8.4\\com.example.librarymanagementsystem.app-main-34:\\layout\\activity_edit_book.xml"
+    },
+    {
+        "merged": "C:\\Users\\Betopia\\.gradle\\daemon\\8.4\\com.example.librarymanagementsystem.app-merged_res-32:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "C:\\Users\\Betopia\\.gradle\\daemon\\8.4\\com.example.librarymanagementsystem.app-main-34:\\mipmap-anydpi-v26\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\Betopia\\.gradle\\daemon\\8.4\\com.example.librarymanagementsystem.app-merged_res-32:\\drawable_ic_return.xml.flat",
+        "source": "C:\\Users\\Betopia\\.gradle\\daemon\\8.4\\com.example.librarymanagementsystem.app-main-34:\\drawable\\ic_return.xml"
+    },
+    {
+        "merged": "C:\\Users\\Betopia\\.gradle\\daemon\\8.4\\com.example.librarymanagementsystem.app-merged_res-32:\\layout_activity_about.xml.flat",
+        "source": "C:\\Users\\Betopia\\.gradle\\daemon\\8.4\\com.example.librarymanagementsystem.app-main-34:\\layout\\activity_about.xml"
+    },
+    {
+        "merged": "C:\\Users\\Betopia\\.gradle\\daemon\\8.4\\com.example.librarymanagementsystem.app-merged_res-32:\\layout_activity_dashboard.xml.flat",
+        "source": "C:\\Users\\Betopia\\.gradle\\daemon\\8.4\\com.example.librarymanagementsystem.app-main-34:\\layout\\activity_dashboard.xml"
+    },
+    {
+        "merged": "C:\\Users\\Betopia\\.gradle\\daemon\\8.4\\com.example.librarymanagementsystem.app-merged_res-32:\\layout_activity_issue_book.xml.flat",
+        "source": "C:\\Users\\Betopia\\.gradle\\daemon\\8.4\\com.example.librarymanagementsystem.app-main-34:\\layout\\activity_issue_book.xml"
+    },
+    {
+        "merged": "C:\\Users\\Betopia\\.gradle\\daemon\\8.4\\com.example.librarymanagementsystem.app-merged_res-32:\\layout_activity_book_list.xml.flat",
+        "source": "C:\\Users\\Betopia\\.gradle\\daemon\\8.4\\com.example.librarymanagementsystem.app-main-34:\\layout\\activity_book_list.xml"
+    },
+    {
+        "merged": "C:\\Users\\Betopia\\.gradle\\daemon\\8.4\\com.example.librarymanagementsystem.app-merged_res-32:\\mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\Betopia\\.gradle\\daemon\\8.4\\com.example.librarymanagementsystem.app-main-34:\\mipmap-anydpi-v26\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\Betopia\\.gradle\\daemon\\8.4\\com.example.librarymanagementsystem.app-merged_res-32:\\layout_fragment_books.xml.flat",
+        "source": "C:\\Users\\Betopia\\.gradle\\daemon\\8.4\\com.example.librarymanagementsystem.app-main-34:\\layout\\fragment_books.xml"
+    },
+    {
+        "merged": "C:\\Users\\Betopia\\.gradle\\daemon\\8.4\\com.example.librarymanagementsystem.app-merged_res-32:\\drawable_ic_home.xml.flat",
+        "source": "C:\\Users\\Betopia\\.gradle\\daemon\\8.4\\com.example.librarymanagementsystem.app-main-34:\\drawable\\ic_home.xml"
+    },
+    {
+        "merged": "C:\\Users\\Betopia\\.gradle\\daemon\\8.4\\com.example.librarymanagementsystem.app-merged_res-32:\\layout_fragment_home.xml.flat",
+        "source": "C:\\Users\\Betopia\\.gradle\\daemon\\8.4\\com.example.librarymanagementsystem.app-main-34:\\layout\\fragment_home.xml"
+    },
+    {
+        "merged": "C:\\Users\\Betopia\\.gradle\\daemon\\8.4\\com.example.librarymanagementsystem.app-merged_res-32:\\layout_activity_reports.xml.flat",
+        "source": "C:\\Users\\Betopia\\.gradle\\daemon\\8.4\\com.example.librarymanagementsystem.app-main-34:\\layout\\activity_reports.xml"
+    },
+    {
+        "merged": "C:\\Users\\Betopia\\.gradle\\daemon\\8.4\\com.example.librarymanagementsystem.app-merged_res-32:\\layout_activity_add_book.xml.flat",
+        "source": "C:\\Users\\Betopia\\.gradle\\daemon\\8.4\\com.example.librarymanagementsystem.app-main-34:\\layout\\activity_add_book.xml"
+    },
+    {
+        "merged": "C:\\Users\\Betopia\\.gradle\\daemon\\8.4\\com.example.librarymanagementsystem.app-merged_res-32:\\drawable_ic_reports.xml.flat",
+        "source": "C:\\Users\\Betopia\\.gradle\\daemon\\8.4\\com.example.librarymanagementsystem.app-main-34:\\drawable\\ic_reports.xml"
+    },
+    {
+        "merged": "C:\\Users\\Betopia\\.gradle\\daemon\\8.4\\com.example.librarymanagementsystem.app-merged_res-32:\\drawable_ic_books.xml.flat",
+        "source": "C:\\Users\\Betopia\\.gradle\\daemon\\8.4\\com.example.librarymanagementsystem.app-main-34:\\drawable\\ic_books.xml"
+    },
+    {
+        "merged": "C:\\Users\\Betopia\\.gradle\\daemon\\8.4\\com.example.librarymanagementsystem.app-merged_res-32:\\menu_bottom_nav_menu.xml.flat",
+        "source": "C:\\Users\\Betopia\\.gradle\\daemon\\8.4\\com.example.librarymanagementsystem.app-main-34:\\menu\\bottom_nav_menu.xml"
+    },
+    {
+        "merged": "C:\\Users\\Betopia\\.gradle\\daemon\\8.4\\com.example.librarymanagementsystem.app-merged_res-32:\\drawable_ic_launcher_foreground.xml.flat",
+        "source": "C:\\Users\\Betopia\\.gradle\\daemon\\8.4\\com.example.librarymanagementsystem.app-main-34:\\drawable\\ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.example.librarymanagementsystem.app-merged_res-32:/layout_fragment_home.xml.flat",
+        "source": "com.example.librarymanagementsystem.app-main-34:/layout/fragment_home.xml"
+    },
+    {
+        "merged": "C:\\Users\\Betopia\\.gradle\\daemon\\8.4\\com.example.librarymanagementsystem.app-merged_res-32:\\layout_activity_return_book.xml.flat",
+        "source": "C:\\Users\\Betopia\\.gradle\\daemon\\8.4\\com.example.librarymanagementsystem.app-main-34:\\layout\\activity_return_book.xml"
+    },
+    {
+        "merged": "C:\\Users\\Betopia\\.gradle\\daemon\\8.4\\com.example.librarymanagementsystem.app-merged_res-32:\\layout_activity_splash.xml.flat",
+        "source": "C:\\Users\\Betopia\\.gradle\\daemon\\8.4\\com.example.librarymanagementsystem.app-main-34:\\layout\\activity_splash.xml"
+    },
+    {
+        "merged": "com.example.librarymanagementsystem.app-merged_res-32:/drawable_ic_dashboard.xml.flat",
+        "source": "com.example.librarymanagementsystem.app-main-34:/drawable/ic_dashboard.xml"
+    }
+]

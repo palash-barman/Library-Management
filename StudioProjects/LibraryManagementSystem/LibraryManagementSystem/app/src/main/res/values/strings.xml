@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Library Management System</string>
+    <string name="by_author">by %1$s</string>
+    <string name="qty_label">Qty: %1$d</string>
+    <string name="student_info">%1$s (ID: %2$s)</string>
+    <string name="date_info">Issued: %1$s  |  Due: %2$s</string>
+</resources>

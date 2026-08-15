@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@color/primary"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Dashboard"
+                android:textColor="@color/white"
+                android:textSize="22sp"
+                android:textStyle="bold" />
+
+            <GridLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:columnCount="2">
+
+                <TextView android:id="@+id/tvTotalBooks" android:layout_width="0dp" android:layout_columnWeight="1" android:layout_height="wrap_content" android:textColor="@color/white" android:textSize="15sp" android:padding="6dp" android:text="Total Books: 0" />
+                <TextView android:id="@+id/tvAvailableBooks" android:layout_width="0dp" android:layout_columnWeight="1" android:layout_height="wrap_content" android:textColor="@color/white" android:textSize="15sp" android:padding="6dp" android:text="Available: 0" />
+                <TextView android:id="@+id/tvIssuedBooks" android:layout_width="0dp" android:layout_columnWeight="1" android:layout_height="wrap_content" android:textColor="@color/white" android:textSize="15sp" android:padding="6dp" android:text="Issued: 0" />
+                <TextView android:id="@+id/tvReturnedBooks" android:layout_width="0dp" android:layout_columnWeight="1" android:layout_height="wrap_content" android:textColor="@color/white" android:textSize="15sp" android:padding="6dp" android:text="Returned: 0" />
+            </GridLayout>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <Button android:id="@+id/btnAddBook" style="@style/DashboardButton" android:text="Add Book" />
+            <Button android:id="@+id/btnIssueBook" style="@style/DashboardButton" android:text="Issue Book" />
+            <Button android:id="@+id/btnAbout" style="@style/DashboardButton" android:text="About" />
+            <Button android:id="@+id/btnLogout" style="@style/DashboardButton" android:text="Logout" android:backgroundTint="@color/red" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

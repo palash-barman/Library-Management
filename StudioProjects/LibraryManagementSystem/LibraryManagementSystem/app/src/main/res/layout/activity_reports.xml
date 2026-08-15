@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/primary"
+        android:padding="16dp"
+        android:text="Reports"
+        android:textColor="@color/white"
+        android:textSize="20sp"
+        android:textStyle="bold" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="8dp"
+            app:cardElevation="2dp"
+            xmlns:app="http://schemas.android.com/apk/res-auto">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="20dp">
+
+                <TextView android:id="@+id/tvTotalBooks" android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="16sp" android:padding="6dp" android:text="Total Books: 0" />
+                <TextView android:id="@+id/tvAvailableBooks" android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="16sp" android:padding="6dp" android:text="Available Books: 0" />
+                <TextView android:id="@+id/tvIssuedBooks" android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="16sp" android:padding="6dp" android:text="Total Issued: 0" />
+                <TextView android:id="@+id/tvReturnedBooks" android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="16sp" android:padding="6dp" android:text="Total Returned: 0" />
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+    </LinearLayout>
+</LinearLayout>
